@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <rect width="1200" height="750" fill="#FAFAFC"/>
+  <defs>
+    <pattern id="grid-NEV03" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#E8EAF0" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-NEV03" cx="82%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#6D28D9" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#6D28D9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#grid-NEV03)"/>
+  <rect width="1200" height="750" fill="url(#glow-NEV03)"/>
+  <rect x="48" y="48" width="1104" height="654" stroke="#D7DAE3" stroke-width="1"/>
+  <line x1="48" y1="120" x2="1152" y2="120" stroke="#E4E6EC" stroke-width="1"/>
+  <line x1="48" y1="618" x2="1152" y2="618" stroke="#E4E6EC" stroke-width="1"/>
+  <line x1="780" y1="120" x2="780" y2="618" stroke="#E4E6EC" stroke-width="1"/>
+
+  <text x="80" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="2.4" fill="#6C707D">NEV · 03  //  VISUAL PLACEHOLDER</text>
+  <rect x="976" y="70" width="144" height="28" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1"/>
+  <text x="1048" y="89" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#6D28D9">16:10 FRAME</text>
+
+  <rect x="96" y="180" width="620" height="320" fill="#FFFFFF" stroke="#E4E6EC" stroke-width="1"/>
+  <rect x="96" y="180" width="620" height="36" fill="#F4F5F8"/>
+  <circle cx="118" cy="198" r="4.5" fill="#D7DAE3"/>
+  <circle cx="134" cy="198" r="4.5" fill="#D7DAE3"/>
+  <circle cx="150" cy="198" r="4.5" fill="#D7DAE3"/>
+  <rect x="132" y="252" width="220" height="14" fill="#0A0A0C"/>
+  <rect x="132" y="282" width="380" height="10" fill="#D7DAE3"/>
+  <rect x="132" y="302" width="320" height="10" fill="#E4E6EC"/>
+  <rect x="132" y="346" width="140" height="38" fill="#6D28D9"/>
+  <rect x="288" y="346" width="140" height="38" fill="#FFFFFF" stroke="#D7DAE3" stroke-width="1"/>
+  <rect x="520" y="246" width="160" height="190" fill="#F4F5F8" stroke="#E4E6EC" stroke-width="1"/>
+  <line x1="520" y1="246" x2="680" y2="436" stroke="#E4E6EC" stroke-width="1"/>
+  <line x1="680" y1="246" x2="520" y2="436" stroke="#E4E6EC" stroke-width="1"/>
+
+  <rect x="820" y="180" width="280" height="140" fill="#FFFFFF" stroke="#E4E6EC" stroke-width="1"/>
+  <rect x="844" y="210" width="96" height="8" fill="#6D28D9"/>
+  <rect x="844" y="236" width="210" height="10" fill="#0A0A0C"/>
+  <rect x="844" y="260" width="170" height="8" fill="#D7DAE3"/>
+
+  <rect x="820" y="348" width="280" height="152" fill="#FFFFFF" stroke="#E4E6EC" stroke-width="1"/>
+  <path d="M 848 468 L 908 432 L 964 446 L 1020 398 L 1072 384" stroke="#6D28D9" stroke-width="2.5" fill="none"/>
+  <circle cx="1072" cy="384" r="5" fill="#6D28D9"/>
+
+  <text x="80" y="662" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#0A0A0C">Nadas Events</text>
+  <text x="80" y="688" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#4A4D57">Meta Ads &amp; Community Engagement</text>
+  <text x="1120" y="672" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#6C707D">REPLACE WITH PROJECT MEDIA</text>
+</svg>
